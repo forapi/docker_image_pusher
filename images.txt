@@ -112,15 +112,16 @@ mysql:8.0.46
 #chromadb/chroma
 #busybox
 #python:3.11-alpine
-python:3.12-slim
+#python:3.12-slim
 #--platform=linux/arm64 python:3.11-alpine
 #--platform=linux/arm64 python:3.11-slim
 #centos:7
 #--platform=linux/arm64 alpine
-maven:3.9.11-eclipse-temurin-21
-eclipse-temurin:21-jre
-ghcr.io/tale/headplane:latest
-headscale/headscale:v0.29.7
-netbirdio/dashboard:latest
-netbirdio/netbird-server:latest
-curlimages/curl
+#maven:3.9.11-eclipse-temurin-21
+#eclipse-temurin:21-jre
+#ghcr.io/tale/headplane:latest
+#headscale/headscale:v0.29.7
+#netbirdio/dashboard:latest
+#netbirdio/netbird-server:latest
+#curlimages/curl
+ghcr.io/usagi-org/ai-goofish
